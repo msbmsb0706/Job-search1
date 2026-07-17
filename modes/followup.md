@@ -57,7 +57,9 @@ Use visual indicators:
 
 ## Step 3 — Generate Follow-up Drafts
 
-For each **overdue** or **urgent** entry only:
+For each **overdue** or **urgent** entry only. The **Confirmed-Time No-Show**
+scenario below is an explicit exception: generate it on the same day even when
+the cadence entry is neither overdue nor urgent.
 
 1. Read the linked report (`reportPath` from JSON) for company context
 2. Read `cv.md` for proof points
@@ -101,6 +103,25 @@ Generate a 3-4 sentence email:
 >
 > Best,
 > [Name]
+
+### Confirmed-Time No-Show
+
+Use this separate same-day template when a recruiter or interviewer confirmed a
+specific call time in a two-way exchange and the time passed without a call.
+This scenario is not governed by the normal day-elapsed cadence.
+
+Generate a concise email that:
+- names the confirmed date/time and time zone;
+- says the candidate is still available during a specific remaining window that day;
+- asks whether the other person can connect in that window or would prefer to reschedule;
+- stays professional and neutral, without implying bad intent.
+
+Require the user to provide the confirmed date, confirmed time, time zone,
+recipient name, and remaining availability. The generated email must name the
+confirmed date, time, and time zone explicitly. Do not infer any of these
+values from the tracker or scrape them.
+
+Example subject: `Re: Confirmed call today at {time}`
 
 ### LinkedIn Follow-up (if no email contact found)
 

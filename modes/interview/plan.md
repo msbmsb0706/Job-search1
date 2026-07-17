@@ -16,6 +16,13 @@ Given a job description and interview date/time, build a structured, time-blocke
 8. **Question bank** at `interview-prep/question-bank.md` — existing gaps (if file exists)
 9. **Prior stated compensation** — if the tracker# is known, run `node salary-gap.mjs --stated-for <tracker#>` (zero tokens). Any prior `stated` observation is a number the candidate already committed to, in an earlier round, to a specific interviewer — feed it into Step 4's quick-reference so the candidate stays consistent instead of accidentally renegotiating.
 
+When later-round panelists are named, also build the **Panel Intel** table
+specified in `modes/interview-prep.md`. Use only panelist details supplied by
+the user, a pasted invite, or a pasted profile/screenshot description. Reuse
+that mode's input contract and output fields; do not scrape profiles or invent
+career history. Include likely decision-maker weighting, trajectory-based
+question angles, and one tailored closing question per panelist.
+
 ---
 
 ## Step 1 — Fit Assessment

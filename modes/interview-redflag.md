@@ -139,7 +139,16 @@ Write the following structure:
 - "No action needed — proceed."
 - "Before accepting: clarify [specific scope/responsibility] in writing."
 - "Before accepting: ask [specific questions] to verify the concern."
-- "Reconsider: the pattern across {N} rounds suggests [specific risk]."}
+- "Reconsider: the pattern across {N} rounds suggests [specific risk]."
+
+When the warning level is `🚩 Reconsider`, also add this suggestion immediately
+after the recommendation. It is a draft only: never write to the file or change
+the tracker automatically.
+
+```markdown
+Consider adding to `data/blacklist.md`:
+| {Company} | {today's date} | company | {one-line reason drawn from the signal breakdown} |
+```
 
 {If Warning level is 🚩 Reconsider (score 4+), append a blacklist suggestion sub-block. Synthesize the one-line reason from the signal table in Step 3/4 — name the specific pattern(s) at 2+ sessions, not a generic label. This is a suggestion only: present the row in `data/blacklist.md`'s table format so the user can copy it in themselves. Never write to `data/blacklist.md`. Render the heading and instructional sentences in `{language.output}` per the project's language-mode rules (see AGENTS.md § "Output Language vs Market Modes") — only the table's column headers (`Company | Since | Scope | Reason`) and the literal `company` scope value stay fixed, since they must match `data/blacklist.md`'s actual file format regardless of output language.
 
