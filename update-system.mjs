@@ -158,6 +158,7 @@ const SYSTEM_PATHS = [
   'match-star.mjs',
   'jd-skill-gap.mjs',
   'prepare-application.mjs',
+  'application-artifacts.mjs',
   'providers/',
   'seeds/',
   'tests/',
